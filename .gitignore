@@ -1,0 +1,6 @@
+/node_modules
+*.pdf
+*.csv
+/OpLogs
+.env
+/insertion_creation/node_modules
